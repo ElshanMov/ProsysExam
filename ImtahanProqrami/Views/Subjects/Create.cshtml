@@ -1,0 +1,56 @@
+@model Subject
+@{
+    ViewData["Title"] = "Yeni dərs";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="mb-0">Yeni dərs</h2>
+    <a class="btn btn-link" asp-action="Index">‹ Geri</a>
+</div>
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <form asp-action="Create" method="post" class="row g-3" novalidate>
+            <div asp-validation-summary="ModelOnly" class="text-danger col-12"></div>
+
+            <div class="col-md-3">
+                <label asp-for="Code" class="form-label"></label>
+                <input asp-for="Code" class="form-control text-uppercase" maxlength="3" />
+                <span asp-validation-for="Code" class="text-danger small"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="Name" class="form-label"></label>
+                <input asp-for="Name" class="form-control" maxlength="30" />
+                <span asp-validation-for="Name" class="text-danger small"></span>
+            </div>
+
+            <div class="col-md-3">
+                <label asp-for="Class" class="form-label"></label>
+                <input asp-for="Class" class="form-control" type="number" min="1" max="11" />
+                <span asp-validation-for="Class" class="text-danger small"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="TeacherFirstName" class="form-label"></label>
+                <input asp-for="TeacherFirstName" class="form-control" maxlength="20" />
+                <span asp-validation-for="TeacherFirstName" class="text-danger small"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="TeacherLastName" class="form-label"></label>
+                <input asp-for="TeacherLastName" class="form-control" maxlength="20" />
+                <span asp-validation-for="TeacherLastName" class="text-danger small"></span>
+            </div>
+
+            <div class="col-12 d-flex gap-2">
+                <button type="submit" class="btn btn-primary">Yadda saxla</button>
+                <a class="btn btn-outline-secondary" asp-action="Index">İmtina</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

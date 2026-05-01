@@ -1,0 +1,37 @@
+@model Student
+@{
+    ViewData["Title"] = "Şagirdi sil";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="mb-0 text-danger">Şagirdi sil</h2>
+    <a class="btn btn-link" asp-action="Index">‹ Geri</a>
+</div>
+
+<div class="alert alert-warning">
+    Bu şagirdi silmək istədiyinizə əminsiniz?
+</div>
+
+<div class="card shadow-sm mb-3">
+    <div class="card-body">
+        <dl class="row mb-0">
+            <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Number)</dt>
+            <dd class="col-sm-9">@Model.Number</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(m => m.FirstName)</dt>
+            <dd class="col-sm-9">@Model.FirstName</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(m => m.LastName)</dt>
+            <dd class="col-sm-9">@Model.LastName</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Class)</dt>
+            <dd class="col-sm-9">@Model.Class</dd>
+        </dl>
+    </div>
+</div>
+
+<form asp-action="Delete" method="post" class="d-flex gap-2">
+    <input type="hidden" asp-for="Number" />
+    <button type="submit" class="btn btn-danger">Sil</button>
+    <a class="btn btn-outline-secondary" asp-action="Index">İmtina</a>
+</form>

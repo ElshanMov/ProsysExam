@@ -1,0 +1,48 @@
+@{
+    ViewData["Title"] = "Ana səhifə";
+}
+
+<div class="p-5 mb-4 bg-white rounded-3 shadow-sm">
+    <div class="container-fluid py-3">
+        <h1 class="display-6 fw-semibold">İmtahan Proqramı</h1>
+        <p class="text-muted mb-0">
+            Orta məktəb şagirdlərinin dərslər üzrə imtahan nəticələrinin qeydiyyatı.
+        </p>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Dərslər</h5>
+                <p class="card-text text-muted">
+                    İmtahan keçiriləcək dərslərin və müəllim məlumatlarının qeydiyyatı.
+                </p>
+                <a class="btn btn-outline-primary" asp-controller="Subjects" asp-action="Index">Keçid et</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Şagirdlər</h5>
+                <p class="card-text text-muted">
+                    Şagird nömrəsi, ad, soyad və sinif məlumatlarının qeydiyyatı.
+                </p>
+                <a class="btn btn-outline-primary" asp-controller="Students" asp-action="Index">Keçid et</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">İmtahanlar</h5>
+                <p class="card-text text-muted">
+                    Şagirdlərin dərslər üzrə imtahan tarixi və qiymətlərinin qeydiyyatı.
+                </p>
+                <a class="btn btn-outline-primary" asp-controller="Exams" asp-action="Index">Keçid et</a>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|c:\\users\\elshan\\desktop\\prosystask\\imtahanproqrami\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|solutionrelative:imtahanproqrami\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|c:\\users\\elshan\\desktop\\prosystask\\imtahanproqrami\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|solutionrelative:imtahanproqrami\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|c:\\users\\elshan\\desktop\\prosystask\\imtahanproqrami\\views\\exams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|solutionrelative:imtahanproqrami\\views\\exams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|c:\\users\\elshan\\desktop\\prosystask\\imtahanproqrami\\views\\exams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|solutionrelative:imtahanproqrami\\views\\exams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|c:\\users\\elshan\\desktop\\prosystask\\imtahanproqrami\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|solutionrelative:imtahanproqrami\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|c:\\users\\elshan\\desktop\\prosystask\\imtahanproqrami\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|solutionrelative:imtahanproqrami\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|c:\\users\\elshan\\desktop\\prosystask\\imtahanproqrami\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|solutionrelative:imtahanproqrami\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|c:\\users\\elshan\\desktop\\prosystask\\imtahanproqrami\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBE0438E-A452-E191-5186-EF3E6A0373FD}|ImtahanProqrami\\ImtahanProqrami.csproj|solutionrelative:imtahanproqrami\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Program.cs",
+              "RelativeDocumentMoniker": "ImtahanProqrami\\Program.cs",
+              "ToolTip": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Program.cs",
+              "RelativeToolTip": "ImtahanProqrami\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAhwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T16:53:30.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\appsettings.json",
+              "RelativeDocumentMoniker": "ImtahanProqrami\\appsettings.json",
+              "ToolTip": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\appsettings.json",
+              "RelativeToolTip": "ImtahanProqrami\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-30T16:52:22.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Views\\Exams\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ImtahanProqrami\\Views\\Exams\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Views\\Exams\\Delete.cshtml",
+              "RelativeToolTip": "ImtahanProqrami\\Views\\Exams\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-30T16:51:13.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Views\\Exams\\Create.cshtml",
+              "RelativeDocumentMoniker": "ImtahanProqrami\\Views\\Exams\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Views\\Exams\\Create.cshtml",
+              "RelativeToolTip": "ImtahanProqrami\\Views\\Exams\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-30T16:51:11.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "ImtahanProqrami\\Models\\Subject.cs",
+              "ToolTip": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Models\\Subject.cs",
+              "RelativeToolTip": "ImtahanProqrami\\Models\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T16:51:04.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "ImtahanProqrami\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Models\\Student.cs",
+              "RelativeToolTip": "ImtahanProqrami\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T16:51:01.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ImtahanProqrami\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ImtahanProqrami\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T16:51:00.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ImtahanProqrami\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\ELSHAN\\Desktop\\ProsysTask\\ImtahanProqrami\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ImtahanProqrami\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T16:50:47.323Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

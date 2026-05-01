@@ -1,0 +1,62 @@
+@model Student
+@{
+    ViewData["Title"] = "Şagird məlumatı";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="mb-0">Şagird məlumatı</h2>
+    <div>
+        <a class="btn btn-outline-primary" asp-action="Edit" asp-route-id="@Model.Number">Düzəliş</a>
+        <a class="btn btn-link" asp-action="Index">‹ Geri</a>
+    </div>
+</div>
+
+<div class="card shadow-sm mb-4">
+    <div class="card-body">
+        <dl class="row mb-0">
+            <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Number)</dt>
+            <dd class="col-sm-9">@Model.Number</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(m => m.FirstName)</dt>
+            <dd class="col-sm-9">@Model.FirstName</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(m => m.LastName)</dt>
+            <dd class="col-sm-9">@Model.LastName</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Class)</dt>
+            <dd class="col-sm-9">@Model.Class</dd>
+        </dl>
+    </div>
+</div>
+
+<h5 class="mb-2">İmtahan nəticələri</h5>
+<div class="card shadow-sm">
+    <div class="table-responsive">
+        <table class="table mb-0 align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>Dərs</th>
+                    <th>Tarix</th>
+                    <th class="text-center">Qiymət</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (!Model.Exams.Any())
+                {
+                    <tr><td colspan="3" class="text-center text-muted py-3">Qeyd yoxdur.</td></tr>
+                }
+                else
+                {
+                    foreach (var e in Model.Exams.OrderByDescending(x => x.ExamDate))
+                    {
+                        <tr>
+                            <td>@(e.Subject is null ? e.SubjectCode : $"{e.Subject.Code} - {e.Subject.Name}")</td>
+                            <td>@e.ExamDate.ToString("dd.MM.yyyy")</td>
+                            <td class="text-center fw-semibold">@e.Mark</td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,49 @@
+@model Student
+@{
+    ViewData["Title"] = "Şagirdi redaktə et";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="mb-0">Şagirdi redaktə et</h2>
+    <a class="btn btn-link" asp-action="Index">‹ Geri</a>
+</div>
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <form asp-action="Edit" method="post" class="row g-3" novalidate>
+            <div asp-validation-summary="ModelOnly" class="text-danger col-12"></div>
+
+            <div class="col-md-3">
+                <label asp-for="Number" class="form-label"></label>
+                <input asp-for="Number" class="form-control" readonly />
+            </div>
+
+            <div class="col-md-4">
+                <label asp-for="FirstName" class="form-label"></label>
+                <input asp-for="FirstName" class="form-control" maxlength="30" />
+                <span asp-validation-for="FirstName" class="text-danger small"></span>
+            </div>
+
+            <div class="col-md-4">
+                <label asp-for="LastName" class="form-label"></label>
+                <input asp-for="LastName" class="form-control" maxlength="30" />
+                <span asp-validation-for="LastName" class="text-danger small"></span>
+            </div>
+
+            <div class="col-md-3">
+                <label asp-for="Class" class="form-label"></label>
+                <input asp-for="Class" class="form-control" type="number" min="1" max="11" />
+                <span asp-validation-for="Class" class="text-danger small"></span>
+            </div>
+
+            <div class="col-12 d-flex gap-2">
+                <button type="submit" class="btn btn-primary">Yenilə</button>
+                <a class="btn btn-outline-secondary" asp-action="Index">İmtina</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
